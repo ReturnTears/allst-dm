@@ -28,8 +28,10 @@
     </select>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="21e67cb3-95d6-44ea-9e9d-b71186c77228" name="Default Changelist" comment="设计模式:工厂方法模式">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/allst/dm/case1/Glyph.java" afterDir="false" />
+    <list default="true" id="21e67cb3-95d6-44ea-9e9d-b71186c77228" name="Default Changelist" comment="设计模式:案例1">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/allst/dm/dp/singleton/HungrySingleton.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/allst/dm/dp/singleton/HungrySingleton.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/allst/dm/dp/singleton/InnerClassSingleton.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/allst/dm/dp/singleton/InnerClassSingleton.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -112,20 +114,7 @@
       <recent name="com.allst.dm.proxy" />
     </key>
   </component>
-  <component name="RunManager" selected="Application.OperClient">
-    <configuration name="CashClient2" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.allst.dm.simple_factory.CashClient2" />
-      <module name="allst-dm" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.allst.dm.simple_factory.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
+  <component name="RunManager" selected="Application.HungrySingleton">
     <configuration name="Client" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
       <option name="MAIN_CLASS_NAME" value="com.allst.dm.decorate2.Client" />
       <module name="allst-dm" />
@@ -145,6 +134,19 @@
       <extension name="coverage">
         <pattern>
           <option name="PATTERN" value="com.allst.dm.decorate.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="HungrySingleton" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.allst.dm.dp.singleton.HungrySingleton" />
+      <module name="allst-dm" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.allst.dm.dp.singleton.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
@@ -180,11 +182,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Application.HungrySingleton" />
         <item itemvalue="Application.OperClient" />
         <item itemvalue="Application.com.allst.dm.agency.Client" />
         <item itemvalue="Application.Client" />
         <item itemvalue="Application.DecoratorClient" />
-        <item itemvalue="Application.CashClient2" />
       </list>
     </recent_temporary>
   </component>
@@ -278,6 +280,17 @@
       <workItem from="1729171215487" duration="59000" />
       <workItem from="1729605682129" duration="1082000" />
       <workItem from="1730903805208" duration="692000" />
+      <workItem from="1734703389568" duration="1283000" />
+      <workItem from="1735220854572" duration="1064000" />
+      <workItem from="1735389870972" duration="695000" />
+      <workItem from="1736346757296" duration="42000" />
+      <workItem from="1736347396216" duration="79000" />
+      <workItem from="1736953523549" duration="43000" />
+      <workItem from="1737899774147" duration="612000" />
+      <workItem from="1738592373464" duration="34000" />
+      <workItem from="1758292262843" duration="692000" />
+      <workItem from="1758544235933" duration="131000" />
+      <workItem from="1766238744744" duration="113000" />
     </task>
     <task id="LOCAL-00001" summary="单一职责原则">
       <created>1582556821029</created>
@@ -622,7 +635,7 @@
       <option name="project" value="LOCAL" />
       <updated>1668421813070</updated>
     </task>
-    <option name="localTasksCounter" value="68" />
+    <option name="localTasksCounter" value="69" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -653,7 +666,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
-    <MESSAGE value="建造者模式简单案例" />
     <MESSAGE value="门面模式(外观模式)简单案例" />
     <MESSAGE value="组合模式简单案例" />
     <MESSAGE value="装饰器模式简单案例" />
@@ -678,7 +690,8 @@
     <MESSAGE value="设计模式:装饰器模式" />
     <MESSAGE value="设计模式:代理模式" />
     <MESSAGE value="设计模式:工厂方法模式" />
-    <option name="LAST_COMMIT_MESSAGE" value="设计模式:工厂方法模式" />
+    <MESSAGE value="设计模式:案例1" />
+    <option name="LAST_COMMIT_MESSAGE" value="设计模式:案例1" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

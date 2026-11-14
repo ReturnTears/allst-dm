@@ -15,7 +15,7 @@ public class HungrySingleton {
 }
 
 class HungrySingletonData {
-    private static HungrySingletonData instance = new HungrySingletonData();
+    private static final HungrySingletonData instance = new HungrySingletonData();
     private HungrySingletonData() {}
     public static HungrySingletonData getInstance() {
         return instance;

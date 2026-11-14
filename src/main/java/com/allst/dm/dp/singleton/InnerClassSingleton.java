@@ -55,7 +55,7 @@ class InnerClassSingletonData {
  * 需要将实例持久化
  */
 class InnerClassSingletonData2 implements Serializable {
-    static final long serialVersionUID = -7972177668134982031L;
+    private static final long serialVersionUID = -7972177668134982031L;
     private static class InnerClassSingletonHelper {
         public static InnerClassSingletonData2 instance = new InnerClassSingletonData2();
     }
