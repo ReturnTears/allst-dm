@@ -2,7 +2,7 @@ package com.allst.dm.adapter;
 
 /**
  * 类适配器
- * 
+ * <p>
  * 电视机专属适配器类
  *
  * @author Hutu
