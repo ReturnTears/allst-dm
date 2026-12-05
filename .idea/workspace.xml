@@ -28,11 +28,11 @@
     </select>
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="21e67cb3-95d6-44ea-9e9d-b71186c77228" name="Default Changelist" comment="提交遗留文件">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/allst/dm/adapter/CallableAdapter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/allst/dm/build/Created.java" afterDir="false" />
+    <list default="true" id="21e67cb3-95d6-44ea-9e9d-b71186c77228" name="Default Changelist" comment="回顾适配器和构造器模式">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/allst/dm/command/Command.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/allst/dm/command/CommandQueue.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/allst/dm/adapter/TVAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/allst/dm/adapter/TVAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/allst/dm/facade/Facade.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/allst/dm/facade/Facade.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -100,32 +100,33 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/IdeaProjects/allst-dm&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;reference.projectsettings.compiler.javacompiler&quot;,
-    &quot;spring.configuration.checksum&quot;: &quot;bbe73b8613ae52194b6a6303f0b85426&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/IdeaProjects/allst-dm/src/main/java/com/allst/dm/command",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "settings.editor.selected.configurable": "reference.projectsettings.compiler.javacompiler",
+    "spring.configuration.checksum": "bbe73b8613ae52194b6a6303f0b85426",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RebelAgentSelection">
     <selection>xr</selection>
   </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\IdeaProjects\allst-dm\src\main\java\com\allst\dm\command" />
       <recent name="E:\IdeaProjects\allst-dm\src\main\resources\picture" />
       <recent name="E:\Projects\allst-dm\src\main\java\com\allst\dm\dp\factory\pizza" />
       <recent name="E:\Projects\allst-dm\src\main\java\com\allst\dm\dp\singleton" />
@@ -325,7 +326,7 @@
       <workItem from="1794659259099" duration="501000" />
       <workItem from="1795100197723" duration="685000" />
       <workItem from="1795864761923" duration="73000" />
-      <workItem from="1796480788493" duration="2620000" />
+      <workItem from="1796480788493" duration="3472000" />
     </task>
     <task id="LOCAL-00001" summary="单一职责原则">
       <created>1582556821029</created>
@@ -670,7 +671,7 @@
       <option name="project" value="LOCAL" />
       <updated>1668421813070</updated>
     </task>
-    <option name="localTasksCounter" value="71" />
+    <option name="localTasksCounter" value="72" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -689,7 +690,6 @@
   </component>
   <component name="VcsManagerConfiguration">
     <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
-    <MESSAGE value="装饰器模式简单案例" />
     <MESSAGE value="适配器模式简单案例" />
     <MESSAGE value="修改适配器模式简单案例、享元模式简单案例" />
     <MESSAGE value="享元模式简单案例" />
@@ -714,7 +714,8 @@
     <MESSAGE value="设计模式:案例1" />
     <MESSAGE value="设计模式" />
     <MESSAGE value="提交遗留文件" />
-    <option name="LAST_COMMIT_MESSAGE" value="提交遗留文件" />
+    <MESSAGE value="回顾适配器和构造器模式" />
+    <option name="LAST_COMMIT_MESSAGE" value="回顾适配器和构造器模式" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
